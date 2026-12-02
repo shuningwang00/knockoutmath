@@ -77,4 +77,12 @@ export const allSitePages: SiteLink[] = [
     label: "Master Math with Top Tutors",
     href: "/master-math-with-singapores-top-tutors/",
   },
+  {
+    label: "Nov 2026 Holiday Programme",
+    href: "/nov-2026-holiday-math-programme/",
+  },
+  {
+    label: "Dec 2026 Holiday Programme",
+    href: "/dec-2026-holiday-math-programme/",
+  },
 ];

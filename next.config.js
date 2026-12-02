@@ -5,7 +5,12 @@ const nextConfig = {
     return [
       {
         source: "/november-holiday-programmes/",
-        destination: "/holiday-math-programme/",
+        destination: "/nov-2026-holiday-math-programme/",
+        permanent: true,
+      },
+      {
+        source: "/holiday-math-programme/",
+        destination: "/nov-2026-holiday-math-programme/",
         permanent: true,
       },
     ];

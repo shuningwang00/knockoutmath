@@ -1,9 +1,3 @@
-"use client";
-
-import { useState } from "react";
-import Image from "next/image";
-import Link from "next/link";
-
 type Programme = {
   name: string;
   shortName: string;
@@ -72,78 +66,32 @@ const programmes: Programme[] = [
 ];
 
 export default function HolidayProgrammesGrid() {
-  const [selected, setSelected] = useState<Programme | null>(null);
-
   return (
-    <>
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {programmes.map((prog) => (
-          <button
-            key={prog.name}
-            onClick={() => setSelected(prog)}
-            className={`group relative overflow-hidden rounded-2xl bg-gradient-to-br ${prog.gradient} p-6 text-left shadow-lg transition hover:scale-[1.02] hover:shadow-xl`}
-          >
-            <span className="font-heading inline-block rounded-full bg-black/30 px-3 py-1 text-xs font-bold uppercase tracking-[0.12em] text-white/90">
-              {prog.tag}
-            </span>
-            <p className="font-heading mt-4 whitespace-pre-line text-3xl font-black uppercase leading-none tracking-tight text-white">
-              {prog.shortName}
-            </p>
-            <p className="font-heading mt-2 text-sm font-bold uppercase tracking-tight text-white/80">
-              {prog.name.split(":")[1]?.trim() ?? prog.name}
-            </p>
-            <div className="mt-4 flex flex-wrap gap-1.5">
-              {prog.runs.map((r) => (
-                <span key={r} className="font-heading rounded-full bg-black/25 px-2.5 py-1 text-xs font-bold text-white/90">
-                  {r}
-                </span>
-              ))}
-            </div>
-            <p className="font-body mt-3 text-xs text-white/60">For {prog.for}</p>
-            <div className="mt-3 flex items-center gap-1.5 text-white/90">
-              <span className="font-heading text-xs font-bold uppercase tracking-[0.1em]">Find out more</span>
-              <svg className="h-3 w-3 transition group-hover:translate-x-0.5" viewBox="0 0 12 12" fill="none">
-                <path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-              </svg>
-            </div>
-          </button>
-        ))}
-      </div>
-
-      {selected && (
+    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {programmes.map((prog) => (
         <div
-          className="fixed inset-0 z-[200] flex items-center justify-center bg-black/80 px-4 py-8 backdrop-blur-sm"
-          onClick={(e) => { if (e.target === e.currentTarget) setSelected(null); }}
+          key={prog.name}
+          className={`relative overflow-hidden rounded-2xl bg-gradient-to-br ${prog.gradient} p-6 shadow-lg`}
         >
-          <div className="relative flex w-full max-w-sm flex-col overflow-hidden rounded-2xl shadow-2xl">
-            <button
-              onClick={() => setSelected(null)}
-              aria-label="Close"
-              className="absolute right-3 top-3 z-10 flex h-8 w-8 items-center justify-center rounded-full bg-black/40 text-white backdrop-blur-sm transition hover:bg-black/60"
-            >
-              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-                <path d="M1 1l10 10M11 1L1 11" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round"/>
-              </svg>
-            </button>
-            <Image
-              src={selected.poster}
-              alt={selected.name}
-              width={800}
-              height={1000}
-              className="w-full object-cover"
-            />
-            <Link
-              href="https://docs.google.com/forms/d/e/1FAIpQLSfRQ4iMdue6U_XDxqGVWiVKzvWrCKQFu0NaK7n0kS8smtC9mA/viewform?usp=send_form"
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => setSelected(null)}
-              className="font-heading flex w-full items-center justify-center bg-orange-500 px-6 py-4 text-sm font-bold uppercase tracking-[0.12em] text-white transition hover:bg-orange-600"
-            >
-              Register interest
-            </Link>
+          <span className="font-heading inline-block rounded-full bg-black/30 px-3 py-1 text-xs font-bold uppercase tracking-[0.12em] text-white/90">
+            {prog.tag}
+          </span>
+          <p className="font-heading mt-4 whitespace-pre-line text-3xl font-black uppercase leading-none tracking-tight text-white">
+            {prog.shortName}
+          </p>
+          <p className="font-heading mt-2 text-sm font-bold uppercase tracking-tight text-white/80">
+            {prog.name.split(":")[1]?.trim() ?? prog.name}
+          </p>
+          <div className="mt-4 flex flex-wrap gap-1.5">
+            {prog.runs.map((r) => (
+              <span key={r} className="font-heading rounded-full bg-black/25 px-2.5 py-1 text-xs font-bold text-white/90">
+                {r}
+              </span>
+            ))}
           </div>
+          <p className="font-body mt-3 text-xs text-white/60">For {prog.for}</p>
         </div>
-      )}
-    </>
+      ))}
+    </div>
   );
 }

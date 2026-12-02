@@ -8,6 +8,7 @@ import {
 } from "@/lib/contact";
 import type { ProgrammePageContent } from "@/lib/programme-pages/types";
 import type { PageTestimonial } from "@/lib/testimonials-page";
+import type { BlogPost } from "@/lib/blog/types";
 import { SITE_URL, FACEBOOK_URL, GOOGLE_MAPS_URL, INSTAGRAM_URL, YOUTUBE_URL } from "@/lib/site";
 
 export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
@@ -62,17 +63,6 @@ export function organizationJsonLd(googleRating?: GooglePlaceRating | null) {
               streetAddress: "144 Upper Bukit Timah Road, #03-38, Beauty World Centre",
               addressLocality: "Singapore",
               postalCode: "588177",
-              addressCountry: "SG",
-            },
-          },
-          {
-            "@type": "Place",
-            name: "Bukit Timah Shopping Centre",
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: "170 Upper Bukit Timah Road, #14-02, Bukit Timah Shopping Centre",
-              addressLocality: "Singapore",
-              postalCode: "588179",
               addressCountry: "SG",
             },
           },
@@ -245,6 +235,22 @@ export function videoObjectJsonLd({
     url: `https://www.youtube.com/watch?v=${videoId}`,
     thumbnailUrl: `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`,
     uploadDate,
+    publisher: { "@id": ORGANIZATION_ID },
+  };
+}
+
+/** Article schema for blog posts. */
+export function articleJsonLd(post: BlogPost) {
+  const postUrl = `${SITE_URL}/${post.slug}/`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": `${postUrl}#article`,
+    headline: post.title,
+    description: post.description,
+    url: postUrl,
+    datePublished: post.publishedAt,
+    author: { "@id": ORGANIZATION_ID },
     publisher: { "@id": ORGANIZATION_ID },
   };
 }

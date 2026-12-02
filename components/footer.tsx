@@ -81,18 +81,7 @@ export default function Footer() {
           </ContactItem>
 
           <ContactItem icon={<LocationIcon />}>
-            <p>
-              <span className="font-semibold text-white">[ Main Branch ]</span>
-              <br />
-              144 Upper Bukit Timah Road, #03-38, Beauty World Centre, Singapore 588177
-            </p>
-          </ContactItem>
-
-          <ContactItem icon={<LocationIcon />}>
-            <p>
-              170 Upper Bukit Timah Road, #14-02, Bukit Timah Shopping Centre, Singapore
-              588179
-            </p>
+            <p>144 Upper Bukit Timah Road, #03-38, Beauty World Centre, Singapore 588177</p>
           </ContactItem>
         </div>
 

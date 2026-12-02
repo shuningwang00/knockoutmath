@@ -13,7 +13,6 @@ import {
   gettingHereSections,
   mainBranch,
   openingHours,
-  secondBranch,
 } from "@/lib/contact";
 import { createPageMetadata } from "@/lib/seo";
 import { faqPageJsonLd } from "@/lib/structured-data";
@@ -88,11 +87,8 @@ export default function ContactUsPage() {
               <ContactRow label="Hours">
                 <OpeningHoursTable />
               </ContactRow>
-              <ContactRow label="Main Branch">
+              <ContactRow label="Address">
                 <p>{mainBranch.address}</p>
-              </ContactRow>
-              <ContactRow label="Second Branch">
-                <p>{secondBranch.address}</p>
               </ContactRow>
             </div>
           </div>
