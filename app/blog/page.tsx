@@ -11,6 +11,8 @@ export const metadata = createPageMetadata({
   path: "/blog/",
 });
 
+const POSTS_PER_PAGE = 5;
+
 function formatDate(iso: string) {
   return new Date(iso).toLocaleDateString("en-SG", {
     day: "numeric",
@@ -19,10 +21,20 @@ function formatDate(iso: string) {
   });
 }
 
-export default function BlogPage() {
+export default async function BlogPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ page?: string }>;
+}) {
+  const { page: pageParam } = await searchParams;
   const sorted = [...blogPosts].sort(
     (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
   );
+
+  const totalPages = Math.ceil(sorted.length / POSTS_PER_PAGE);
+  const currentPage = Math.min(Math.max(Number(pageParam) || 1, 1), totalPages);
+  const start = (currentPage - 1) * POSTS_PER_PAGE;
+  const pagePosts = sorted.slice(start, start + POSTS_PER_PAGE);
 
   return (
     <div>
@@ -37,7 +49,7 @@ export default function BlogPage() {
             </p>
 
             <div className="mt-12 space-y-10">
-              {sorted.map((post) => (
+              {pagePosts.map((post) => (
                 <article key={post.slug} className="border-b border-zinc-100 pb-10">
                   <p className="text-sm font-semibold text-zinc-400">{formatDate(post.publishedAt)}</p>
                   <Link href={`/${post.slug}/`} className="group mt-2 block">
@@ -55,6 +67,36 @@ export default function BlogPage() {
                 </article>
               ))}
             </div>
+
+            {totalPages > 1 && (
+              <div className="mt-12 flex items-center justify-between gap-4">
+                {currentPage > 1 ? (
+                  <Link
+                    href={currentPage === 2 ? "/blog/" : `/blog/?page=${currentPage - 1}`}
+                    className="rounded-md border border-zinc-200 px-4 py-2 text-sm font-semibold text-zinc-700 hover:border-orange-500 hover:text-orange-500 transition-colors"
+                  >
+                    ← Previous
+                  </Link>
+                ) : (
+                  <span />
+                )}
+
+                <p className="text-sm text-zinc-400">
+                  Page {currentPage} of {totalPages}
+                </p>
+
+                {currentPage < totalPages ? (
+                  <Link
+                    href={`/blog/?page=${currentPage + 1}`}
+                    className="rounded-md border border-zinc-200 px-4 py-2 text-sm font-semibold text-zinc-700 hover:border-orange-500 hover:text-orange-500 transition-colors"
+                  >
+                    Next →
+                  </Link>
+                ) : (
+                  <span />
+                )}
+              </div>
+            )}
           </FadeIn>
         </div>
       </section>

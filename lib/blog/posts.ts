@@ -1221,6 +1221,402 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "trigonometry-vectors-and-calculus-a-sec-4-a-math-survival-guide",
+    title: "Trigonometry, Vectors, and Calculus: A Sec 4 A Math Survival Guide",
+    lead: "POV: You understood everything in Sec 3, and then Sec 4 A Math arrived.",
+    description:
+      "Sec 4 A Math got you stressed? Trigonometry, vectors, and calculus are where most students drop marks. Here's how to actually survive them before O Levels.",
+    publishedAt: "2026-08-11",
+    sections: [
+      {
+        paragraphs: [
+          "Trigonometry identities. Vectors. Differentiation and integration. All hitting at once.",
+          "These three topics are responsible for more A Math grade drops than anything else in the O Level syllabus. Here's a no-fluff guide to each one — and how to stop losing marks on them.",
+        ],
+      },
+      {
+        heading: "Trigonometry: It's Not About Memorising Formulas",
+        paragraphs: [
+          "Most students fail trigo because they try to memorise every identity. That's the wrong move.",
+          "The O Level A Math trig syllabus tests you on proving identities, solving equations, and the R-formula (expressing asinθ + bcosθ in the form Rsin(θ + α)). These are method-based, not memory-based.",
+          "Where students lose marks:",
+        ],
+        bullets: [
+          { bold: "Forgetting to find all solutions within the given range", body: "when solving trig equations" },
+          { bold: "Using the wrong form of the R-formula", body: "(sin vs cos)" },
+          { bold: "Trying to 'spot' the proof", body: "instead of working from one side only" },
+        ],
+        callout:
+          "Practise proofs daily — even just one per day. The patterns click fast once you've seen enough of them. At Knockout Math, we drill trigonometry proofs heavily in Sec 4 because the method is learnable, it just takes reps.",
+      },
+      {
+        heading: "Vectors: Don't Overcomplicate It",
+        paragraphs: [
+          "Vectors trips students up because it looks abstract. It's not.",
+          "At O Level A Math level, vectors is fundamentally about direction, magnitude, and position — and the key skill is knowing when to use the scalar product (dot product) to find angles or prove perpendicularity.",
+          "Where students lose marks:",
+        ],
+        bullets: [
+          { bold: "Confusing position vectors and displacement vectors", body: "" },
+          { bold: "Forgetting that parallel vectors are scalar multiples of each other", body: "" },
+          { bold: "Not showing working clearly", body: "for 'show that' questions" },
+        ],
+        callout:
+          "Draw every single vectors question. No exceptions. A diagram turns an abstract question into something visual and manageable. This is a topic where 30 minutes of the right practice beats 3 hours of re-reading notes.",
+      },
+      {
+        heading: "Calculus: The Topic That Separates A1s From B3s",
+        paragraphs: [
+          "Calculus — differentiation and integration — is where the most marks are up for grabs in O Level A Math. It's also the topic most students half-learn.",
+          "Differentiation tends to be okay. Integration is where students fall apart because it requires recognising which technique to use rather than following a fixed process.",
+          "Where students lose marks:",
+        ],
+        bullets: [
+          { bold: "Forgetting +c in indefinite integrals", body: "(yes, examiners still take marks for this)" },
+          { bold: "Misidentifying when to use substitution vs standard form integration", body: "" },
+          { bold: "Applying chain rule incorrectly under pressure", body: "" },
+        ],
+        callout:
+          "Learn integration technique triggers, not just the techniques. Ask: 'What's stopping me from integrating directly?' If the answer is 'nothing', do it. If something is blocking you, that's your cue for substitution. Tutors at Knockout Math all teach integration this way — as a decision tree, not a formula list.",
+      },
+      {
+        heading: "The Honest Truth About Sec 4 A Math",
+        paragraphs: [
+          "These three topics — trigo, vectors, calculus — make up the bulk of your O Level A Math paper. You can't afford to be shaky on any of them.",
+          "The students who score A1 aren't necessarily smarter. They've just had someone break these topics down into a process they can actually follow under exam conditions.",
+          "That's what we do at Knockout Math. Our Sec 4 A Math programme focuses specifically on the high-mark topics, teaches technique over memorisation, and gives you enough practice to make it automatic by O Levels.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "secondary-school-math-tuition-in-singapore-how-to-choose-the-right-centre",
+    title: "Secondary School Math Tuition in Singapore: How to Choose the Right Centre",
+    lead: "POV: Your parents are comparing 5 tuition centres and none of them seem different.",
+    description:
+      "Not all secondary math tuition centres in Singapore are the same. Here's a no-fluff guide to choosing the right one for E Math, A Math, and O Levels.",
+    publishedAt: "2026-08-11",
+    sections: [
+      {
+        paragraphs: [
+          "Same 'results-driven' tagline. Same 'experienced tutors'. Same promise of grade improvement.",
+          "So how do you actually tell them apart? Here's what to look at — and what to ignore — when choosing secondary school math tuition in Singapore.",
+        ],
+      },
+      {
+        heading: "E Math or A Math (or Both)?",
+        paragraphs: [
+          "This is the first question to answer before you even start looking.",
+          "E Math (Elementary Mathematics) is taken by all secondary students. A Math (Additional Mathematics) is optional but critical if your child is considering JC or a science-related track in Junior College, Polytechnic or University.",
+          "Knockout Math specialises in Upper Primary Math, Secondary E Math, A Math, and continues right through to JC H1/H2 Math — so our tutors teach for the long run, not just the next exam.",
+          "Know what your child needs before committing to a centre.",
+        ],
+      },
+      {
+        heading: "Does the Tutor Actually Teach, or Do They Just Supervise?",
+        paragraphs: [
+          "This sounds like an obvious question but it's where a lot of tuition money gets wasted.",
+          "Some centres seat students in front of worksheets and only step in when a hand goes up. That's supervised self-study, not tuition.",
+          "What you want is a tutor who explains concepts, corrects misconceptions, and teaches students how to think through new problems — not just mark homework. Ask during a trial class: does the tutor explain the why behind each method, or just show the working?",
+        ],
+      },
+      {
+        heading: "Small Classes Beat Big Ones — Full Stop",
+        paragraphs: [
+          "A class of 20 students with one tutor means your child gets, at best, a few minutes of individual attention per session. For a subject like A Math where one conceptual gap can cascade into failing an entire topic, that's not enough.",
+          "Look for centres where class sizes are capped small enough that the tutor notices — and addresses — individual errors. At Knockout Math, we keep group sizes manageable specifically because secondary math mistakes compound fast.",
+        ],
+      },
+      {
+        heading: "Check the Track Record — But Ask the Right Questions",
+        paragraphs: ["Every centre claims great results. Cut through it by asking:"],
+        bullets: [
+          { bold: "What percentage of your students improved by at least one grade?", body: "" },
+          { bold: "How many of your students scored A1/A2 in O Level E Math or A Math last year?", body: "" },
+          { bold: "Can I speak to a current or former student?", body: "" },
+        ],
+        callout: "Centres with real track records can answer these specifically. Vague answers like 'most of our students improve' are a sign to keep looking.",
+      },
+      {
+        heading: "Location and Schedule Matter More Than You Think",
+        paragraphs: [
+          "The best tuition centre in Singapore is useless if your child dreads the commute and skips sessions. Proximity to home or school, class timing around CCAs, and whether online options are available on busy weeks — these are practical factors that determine whether your child actually shows up consistently. Consistency beats intensity every time.",
+        ],
+      },
+      {
+        heading: "Does the Centre Teach Beyond the Exam?",
+        paragraphs: [
+          "Secondary math is the foundation for JC. A good tuition centre doesn't just prep students for O Levels — it builds the thinking skills they'll need for H1/H2 Math if they go to JC.",
+          "This is an underrated differentiator. Centres that also offer JC tuition (like Knockout Math) naturally build secondary students with the right depth, because the tutors know what's coming next.",
+        ],
+      },
+      {
+        heading: "The Short Version",
+        paragraphs: [
+          "Look for: small classes, real teaching (not just worksheets), specific track records, and a centre that covers the full journey — not just the next exam.",
+          "That's what Knockout Math is built around. Secondary Math, O Levels, and right through to JC — one centre, no switching.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "o-level-e-math-vs-a-math-which-should-your-child-take",
+    title: "O Level E Math vs A Math: Which Should Your Child Take?",
+    lead: "POV: Your Sec 1 orientation package says \"A Math is optional\" and you have no idea what that means.",
+    description:
+      "E Math or A Math — or both? Here's the honest breakdown Singapore parents and Sec 1 students need before making the call.",
+    publishedAt: "2026-08-11",
+    sections: [
+      {
+        paragraphs: [
+          "Here's the thing — optional doesn't mean it doesn't matter. For some students, skipping A Math closes doors before they even know the doors exist.",
+          "Here's the real difference between the two, and how to decide.",
+        ],
+      },
+      {
+        heading: "What's the Actual Difference?",
+        paragraphs: [
+          "E Math (Elementary Mathematics) is compulsory for all O Level students. It covers foundational topics — algebra, geometry, statistics, trigonometry — and is designed to be accessible across ability levels.",
+          "A Math (Additional Mathematics) goes deeper. It introduces calculus, harder trigonometry, proofs, and abstract algebra. It's a separate subject taken on top of E Math, not instead of it.",
+          "You can't take A Math without also taking E Math. But you can take E Math without A Math.",
+        ],
+      },
+      {
+        heading: "Who Should Take A Math?",
+        paragraphs: ["Take A Math if your child is planning to:"],
+        bullets: [
+          {
+            bold: "Go to JC",
+            body: "— H1 and H2 Math at JC are direct extensions of A Math. Students without A Math background hit a wall in JC1 that is very hard to recover from.",
+          },
+          {
+            bold: "Take science or engineering at polytechnic or university",
+            body: "— Many tertiary courses in engineering, computing, and applied sciences expect A Math-level foundations.",
+          },
+          {
+            bold: "Keep options open",
+            body: "— At Sec 1 or 2, most students don't know where they're headed. A Math keeps more doors open than it closes.",
+          },
+        ],
+        callout:
+          "Tutors at Knockout Math consistently see the same thing: students who skipped A Math and then went to JC regret it. Students who took A Math and went to poly say the extra workload was manageable.",
+      },
+      {
+        heading: "Who Can Skip A Math?",
+        paragraphs: ["Skipping A Math is a reasonable call if:"],
+        bullets: [
+          {
+            bold: "Your child is set on a poly course that doesn't require it",
+            body: "(arts, design, culinary, early childhood, etc.)",
+          },
+          {
+            bold: "They're already stretched thin across subjects",
+            body: "and A Math would tank their overall L1R5",
+          },
+          {
+            bold: "Their E Math foundation is shaky",
+            body: "— taking A Math on a weak E Math base is a recipe for both grades suffering",
+          },
+        ],
+        callout:
+          "The key question isn't 'is my child good at math?' It's 'what does my child's post-secondary path actually require?'",
+      },
+      {
+        heading: "The Grade Impact: Be Honest About This",
+        paragraphs: [
+          "A Math is harder. That's just true. Students who take it and struggle can end up with a grade that drags down their L1R5.",
+          "If your child is consistently scoring above 75 in school math and enjoys the subject, A Math is very manageable with the right support. If they're scraping through E Math, adding A Math is a risk.",
+          "At Knockout Math, we assess this with parents early — because the wrong decision in Sec 2 creates stress that lasts all the way to O Levels.",
+        ],
+      },
+      {
+        heading: "The Bottom Line",
+        bullets: [
+          {
+            bold: "E Math Only:",
+            body: "compulsory, manageable for most, suits students with a clear non-JC path (poly, ITE)",
+          },
+          {
+            bold: "E Math + A Math:",
+            body: "A Math is optional but opens every door — JC, science poly, engineering — and makes the JC transition far smoother",
+          },
+        ],
+        callout:
+          "If you're not sure whether A Math is right for your child, that's exactly the kind of conversation we have at Knockout Math. We cover both E Math and A Math across all secondary levels — and we'll give you a straight answer.",
+      },
+    ],
+  },
+  {
+    slug: "e-math-or-a-math-in-secondary-3-what-singapore-parents-need-to-know",
+    title: "How to Prepare for O Level A Math in Secondary 3 (Don't Wait Till Sec 4)",
+    lead: "POV: You told yourself you'd \"get serious in Sec 4\" and now it's Sec 4.",
+    description:
+      "Sec 3 is where O Level A Math is won or lost — not Sec 4. Here's exactly how to build the right foundation before the pressure kicks in.",
+    publishedAt: "2026-08-11",
+    sections: [
+      {
+        paragraphs: [
+          "Every math tutor in Singapore has heard this. Students coast through Sec 3, bank on a Sec 4 grind, and then discover the problem: Sec 4 A Math builds directly on Sec 3 A Math. If the foundation is shaky, the grind doesn't save you — it just exhausts you.",
+          "Here's what to actually do in Sec 3.",
+        ],
+      },
+      {
+        heading: "Why Sec 3 Is the Real Battleground",
+        paragraphs: [
+          "The O Level A Math syllabus is split across two years. Sec 3 covers the foundational topics — polynomials, logarithms, exponential functions, coordinate geometry, and introductory differentiation. Sec 4 picks up where Sec 3 left off and adds harder calculus, more trigonometry, and integration.",
+          "If you don't own the Sec 3 content, Sec 4 becomes a revision of two years at once. That's where students fall apart.",
+          "The students who struggle most are those who passed Sec 3 A Math by memorising methods without understanding them. They hit Sec 4 and the wheels come off.",
+        ],
+      },
+      {
+        heading: "What to Focus on in Sec 3",
+        numberedItems: [
+          {
+            heading: "Polynomials and Factor Theorem",
+            paragraphs: [
+              "This is the gateway topic. Students who understand factor theorem deeply find algebra throughout the rest of A Math much more manageable. Don't just memorise the steps — understand why you're doing each one.",
+            ],
+          },
+          {
+            heading: "Logarithms and Exponential Functions",
+            paragraphs: [
+              "Log rules trip students up because they look similar but behave differently. Master them in Sec 3. By Sec 4 they appear inside calculus questions, and you can't afford to slow down to remember log rules mid-question.",
+            ],
+          },
+          {
+            heading: "Coordinate Geometry",
+            paragraphs: [
+              "Lots of marks, very learnable. This is a topic where consistent practice in Sec 3 pays off directly — the question types are predictable and the method is systematic.",
+            ],
+          },
+          {
+            heading: "Introduction to Differentiation",
+            paragraphs: [
+              "This is where students should invest the most attention in Sec 3. Differentiation is the entry point to all of Sec 4 calculus. Every hour spent getting this right in Sec 3 saves three hours of confusion in Sec 4.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Habits That Actually Help",
+        bullets: [
+          {
+            bold: "Do one A Math question every day.",
+            body: "Not a paper — one question. Consistent low-volume practice beats occasional marathon sessions for building retention. Make sure it's a challenging one.",
+          },
+          {
+            bold: "Don't move on until you understand why you got something wrong.",
+            body: "Reproduce the solution from scratch the next day. If you can't, the gap is still there.",
+          },
+          {
+            bold: "Get help early, not urgently.",
+            body: "The students who do best aren't the ones who come in Sec 4 panicking — they're the ones who came in Sec 3 to stay ahead.",
+          },
+        ],
+      },
+      {
+        heading: "When to Start Tuition for A Math",
+        paragraphs: [
+          "If your child is starting Sec 3 A Math: now. Not after the first test. Not after the first failed test.",
+          "The students who come to Knockout Math in Sec 3 consistently outperform those who start in Sec 4 — not because Sec 3 students are smarter, but because they have time to build understanding rather than just patch gaps. We offer math diagnostic tests to assess students' strengths and weaknesses, so we can tailor our class direction and teaching style accordingly.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "math-tuition-singapore-group-classes-vs-private-lessons-which-learning-format-suits-your-child",
+    title: "Group Tuition vs 1-on-1 Math Coaching: What's Right for Your Child's Learning Style?",
+    lead: "POV: Your child is struggling in math and you don't know whether to get a group class or a private tutor.",
+    description:
+      "Group tuition or 1-on-1 math coaching? Both have a place — but one is almost always the better fit for your child. Here's how to tell which.",
+    publishedAt: "2026-08-11",
+    sections: [
+      {
+        paragraphs: [
+          "Group and 1-on-1 tuition aren't competing options — they serve different students at different stages. Here's how to read which one your child actually needs.",
+        ],
+      },
+      {
+        heading: "What Group Tuition Does Well",
+        bullets: [
+          {
+            bold: "Structured and paced.",
+            body: "A well-run group class moves at a deliberate pace through the syllabus — E Math, A Math, IP Math, H2 Math — with a clear curriculum that ensures nothing gets skipped. Students who need structure thrive here.",
+          },
+          {
+            bold: "Competitive in a good way.",
+            body: "Watching classmates tackle the same hard question creates a healthy pressure to keep up. Many students push harder in a group than they ever would alone with a tutor.",
+          },
+          {
+            bold: "Exposes students to questions they wouldn't have thought to ask.",
+            body: "When a classmate asks something you assumed you understood — and the tutor's answer reveals a gap — that's learning you can't replicate in a one-to-one setting.",
+          },
+          {
+            bold: "More affordable.",
+            body: "Good group tuition at a specialist centre costs significantly less than private 1-on-1 sessions, making it sustainable over the long preparation period before O Levels or A Levels.",
+          },
+        ],
+        callout:
+          "Where it falls short: If your child has a specific, deep misconception that needs untangling, a group class can't stop for 20 minutes to fix it. The class moves on.",
+      },
+      {
+        heading: "What 1-on-1 Coaching Does Well",
+        bullets: [
+          {
+            bold: "Finds and fixes the exact gap.",
+            body: "A private tutor can pinpoint precisely where a student's understanding breaks down and address it directly without any other students in the way.",
+          },
+          {
+            bold: "Works for students with confidence issues.",
+            body: "Some students will never raise their hand in a group. They'll nod along, copy the solution, and leave none the wiser. 1-on-1 removes that social pressure entirely.",
+          },
+          {
+            bold: "Flexible.",
+            body: "Topics, pace, and session focus can shift based on what's coming up — an upcoming school exam, a weak chapter, or a concept from last term that never quite landed.",
+          },
+        ],
+        callout:
+          "Where it falls short: It can create dependency. Students who only ever do math with a tutor next to them sometimes struggle to perform alone under exam conditions. Good private tutors build independence; not all do.",
+      },
+      {
+        heading: "The Honest Answer: It Depends on the Nature of the Problem",
+        bullets: [
+          {
+            bold: "Choose group tuition if:",
+            body: "your child is broadly keeping up but needs consistent reinforcement, structured syllabus coverage, and the discipline of a regular class environment. This fits most secondary and JC students working toward O Level or A Level math.",
+          },
+          {
+            bold: "Choose 1-on-1 if:",
+            body: "your child has a specific, significant gap — failing a major topic, coming back from a long absence, or needing to be brought up to speed quickly before exams. Use it as a targeted intervention, not a permanent setup.",
+          },
+        ],
+        callout:
+          "Many families use both: a group class for ongoing learning, and occasional 1-on-1 sessions when something specific needs fixing. This hybrid approach is common and works well.",
+      },
+      {
+        heading: "What to Watch Out For Either Way",
+        bullets: [
+          {
+            bold: "In group tuition:",
+            body: "class size matters enormously. A group of 6 is very different from a group of 20. Ask the centre exactly how many students share a tutor.",
+          },
+          {
+            bold: "In 1-on-1:",
+            body: "beware of tutors who do the work for the student rather than teaching them to do it themselves. If your child can't replicate solutions independently after a few months, something isn't working.",
+          },
+        ],
+      },
+      {
+        heading: "Why Knockout Math Runs Small Group Classes — Not Large Ones",
+        paragraphs: [
+          "At Knockout Math in Bukit Timah, our classes are deliberately kept small. We teach Secondary Math, IP Math, O Level E Math, A Math, and JC H2 Math — subjects where individual attention within a group setting is non-negotiable.",
+          "Our KICK Method — Knowledge, Interpret, Coach, Knockout — is built around active engagement in every session. That only works when class sizes are manageable enough for a tutor to coach each student, not just present to them.",
+          "It's the structured accountability of group tuition, with the individual attention that actually moves grades.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
