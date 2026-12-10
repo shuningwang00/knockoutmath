@@ -13,6 +13,16 @@ const nextConfig = {
         destination: "/nov-2026-holiday-math-programme/",
         permanent: true,
       },
+      {
+        source: "/programmes/secondary-ip-math-tuition",
+        destination: "/secondary-ip-math-tuition/",
+        permanent: true,
+      },
+      {
+        source: "/programmes/secondary-ip-math-tuition/",
+        destination: "/secondary-ip-math-tuition/",
+        permanent: true,
+      },
     ];
   },
   images: {
