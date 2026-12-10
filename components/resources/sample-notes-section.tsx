@@ -1,6 +1,6 @@
 import Link from "next/link";
 import FadeIn from "@/components/fade-in";
-import type { SampleNoteCategory } from "@/lib/resources";
+import type { SampleNoteCategory, SampleNotePair } from "@/lib/resources";
 import { hasSampleNotes, sampleNoteCategories } from "@/lib/resources";
 
 function DocumentIcon() {
@@ -26,8 +26,38 @@ function DownloadIcon() {
   );
 }
 
+function NotePairRow({ pair }: { pair: SampleNotePair }) {
+  return (
+    <li>
+      <p className="font-heading mb-1.5 text-xs font-bold uppercase tracking-[0.1em] text-zinc-500">
+        {pair.topic}
+      </p>
+      <div className="grid grid-cols-2 gap-2">
+        {[pair.questions, pair.answers].map((note) => (
+          <a
+            key={note.id}
+            href={note.fileUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex items-center justify-between gap-2 rounded-xl border border-zinc-200 px-3 py-2.5 transition hover:border-orange-500 hover:bg-orange-50/40"
+          >
+            <p className="font-heading text-sm font-bold text-black group-hover:text-orange-600">
+              {note.title}
+            </p>
+            <span className="inline-flex shrink-0 items-center gap-1 text-xs font-semibold uppercase tracking-wide text-orange-500">
+              <DownloadIcon />
+              PDF
+            </span>
+          </a>
+        ))}
+      </div>
+    </li>
+  );
+}
+
 function CategoryCard({ category }: { category: SampleNoteCategory }) {
   const downloadableNotes = category.notes.filter((note) => note.fileUrl);
+  const hasContent = downloadableNotes.length > 0 || (category.pairs && category.pairs.length > 0);
 
   return (
     <article className="card-lift flex h-full flex-col overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-sm">
@@ -46,8 +76,8 @@ function CategoryCard({ category }: { category: SampleNoteCategory }) {
       </div>
 
       <div className="flex flex-1 flex-col px-5 py-5">
-        {downloadableNotes.length > 0 ? (
-          <ul className="space-y-3">
+        {hasContent ? (
+          <ul className="space-y-4">
             {downloadableNotes.map((note) => (
               <li key={note.id}>
                 <a
@@ -71,6 +101,9 @@ function CategoryCard({ category }: { category: SampleNoteCategory }) {
                 </a>
               </li>
             ))}
+            {category.pairs?.map((pair) => (
+              <NotePairRow key={pair.topic} pair={pair} />
+            ))}
           </ul>
         ) : (
           <p className="font-body rounded-xl border border-dashed border-zinc-300 bg-zinc-50 px-4 py-6 text-center text-sm leading-relaxed text-zinc-600">
@@ -78,12 +111,26 @@ function CategoryCard({ category }: { category: SampleNoteCategory }) {
           </p>
         )}
 
-        <Link
-          href={category.programmeHref}
-          className="font-heading mt-auto pt-5 text-sm font-bold uppercase tracking-[0.08em] text-orange-500 transition hover:text-orange-600"
-        >
-          View programme →
-        </Link>
+        {category.programmeLinks ? (
+          <div className="mt-auto flex gap-3 pt-5">
+            {category.programmeLinks.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="font-heading text-sm font-bold uppercase tracking-[0.08em] text-orange-500 transition hover:text-orange-600"
+              >
+                {link.label} →
+              </Link>
+            ))}
+          </div>
+        ) : (
+          <Link
+            href={category.programmeHref ?? "/"}
+            className="font-heading mt-auto pt-5 text-sm font-bold uppercase tracking-[0.08em] text-orange-500 transition hover:text-orange-600"
+          >
+            View programme →
+          </Link>
+        )}
       </div>
     </article>
   );
