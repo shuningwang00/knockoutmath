@@ -85,12 +85,12 @@ export const sampleNoteCategories: SampleNoteCategory[] = [
         questions: {
           id: "questions-s1-hcf-lcm",
           title: "Questions",
-          fileUrl: "/resources/sample-notes/%5BTC%5D%20KOM%20S1%20HCF%20LCM.pdf",
+          fileUrl: "/resources/sample-notes/%5BSC%5D%20KOM%20S1%20HCF%20LCM.pdf",
         },
         answers: {
           id: "answers-s1-hcf-lcm",
           title: "Answers",
-          fileUrl: "/resources/sample-notes/%5BSC%5D%20KOM%20S1%20HCF%20LCM.pdf",
+          fileUrl: "/resources/sample-notes/%5BTC%5D%20KOM%20S1%20HCF%20LCM.pdf",
         },
       },
       {
@@ -98,12 +98,12 @@ export const sampleNoteCategories: SampleNoteCategory[] = [
         questions: {
           id: "questions-s2-simultaneous-linear-inequality",
           title: "Questions",
-          fileUrl: "/resources/sample-notes/%5BTC%5D%20KOM%20S2%20Simultaneous%20Linear%20Inequality.pdf",
+          fileUrl: "/resources/sample-notes/%5BSC%5D%20KOM%20S2%20Simultaneous%20Linear%20Inequality.pdf",
         },
         answers: {
           id: "answers-s2-simultaneous-linear-inequality",
           title: "Answers",
-          fileUrl: "/resources/sample-notes/%5BSC%5D%20KOM%20S2%20Simultaneous%20Linear%20Inequality.pdf",
+          fileUrl: "/resources/sample-notes/%5BTC%5D%20KOM%20S2%20Simultaneous%20Linear%20Inequality.pdf",
         },
       },
     ],
@@ -123,12 +123,12 @@ export const sampleNoteCategories: SampleNoteCategory[] = [
         questions: {
           id: "questions-em-inequalities",
           title: "Questions",
-          fileUrl: "/resources/sample-notes/%5BTC%5D%20KOM%20EM%20Inequalities.pdf",
+          fileUrl: "/resources/sample-notes/%5BSC%5D%20KOM%20EM%20Inequalities.pdf",
         },
         answers: {
           id: "answers-em-inequalities",
           title: "Answers",
-          fileUrl: "/resources/sample-notes/%5BSC%5D%20KOM%20EM%20Inequalities.pdf",
+          fileUrl: "/resources/sample-notes/%5BTC%5D%20KOM%20EM%20Inequalities.pdf",
         },
       },
       {
@@ -136,12 +136,12 @@ export const sampleNoteCategories: SampleNoteCategory[] = [
         questions: {
           id: "questions-am-binomial-theorem",
           title: "Questions",
-          fileUrl: "/resources/sample-notes/%5BTC%5D%20KOM%20AM%20Binomial%20Theorem.pdf",
+          fileUrl: "/resources/sample-notes/%5BSC%5D%20KOM%20AM%20Binomial%20Theorem.pdf",
         },
         answers: {
           id: "answers-am-binomial-theorem",
           title: "Answers",
-          fileUrl: "/resources/sample-notes/%5BSC%5D%20KOM%20AM%20Binomial%20Theorem.pdf",
+          fileUrl: "/resources/sample-notes/%5BTC%5D%20KOM%20AM%20Binomial%20Theorem.pdf",
         },
       },
       {
@@ -149,12 +149,12 @@ export const sampleNoteCategories: SampleNoteCategory[] = [
         questions: {
           id: "questions-am-differentiation",
           title: "Questions",
-          fileUrl: "/resources/sample-notes/%5BTC%5D%20KOM%20AM%20Differentiation.pdf",
+          fileUrl: "/resources/sample-notes/%5BSC%5D%20KOM%20AM%20Differentiation.pdf",
         },
         answers: {
           id: "answers-am-differentiation",
           title: "Answers",
-          fileUrl: "/resources/sample-notes/%5BSC%5D%20KOM%20AM%20Differentiation.pdf",
+          fileUrl: "/resources/sample-notes/%5BTC%5D%20KOM%20AM%20Differentiation.pdf",
         },
       },
       {
@@ -162,12 +162,12 @@ export const sampleNoteCategories: SampleNoteCategory[] = [
         questions: {
           id: "questions-am-integration",
           title: "Questions",
-          fileUrl: "/resources/sample-notes/%5BTC%5D%20KOM%20AM%20integration.pdf",
+          fileUrl: "/resources/sample-notes/%5BSC%5D%20KOM%20AM%20integration.pdf",
         },
         answers: {
           id: "answers-am-integration",
           title: "Answers",
-          fileUrl: "/resources/sample-notes/%5BSC%5D%20KOM%20AM%20integration.pdf",
+          fileUrl: "/resources/sample-notes/%5BTC%5D%20KOM%20AM%20integration.pdf",
         },
       },
       {
@@ -175,12 +175,12 @@ export const sampleNoteCategories: SampleNoteCategory[] = [
         questions: {
           id: "questions-am-kinematics",
           title: "Questions",
-          fileUrl: "/resources/sample-notes/%5BTC%5D%20KOM%20AM%20kinematics.pdf",
+          fileUrl: "/resources/sample-notes/%5BSC%5D%20KOM%20AM%20kinematics.pdf",
         },
         answers: {
           id: "answers-am-kinematics",
           title: "Answers",
-          fileUrl: "/resources/sample-notes/%5BSC%5D%20KOM%20AM%20kinematics.pdf",
+          fileUrl: "/resources/sample-notes/%5BTC%5D%20KOM%20AM%20kinematics.pdf",
         },
       },
       {
@@ -188,12 +188,12 @@ export const sampleNoteCategories: SampleNoteCategory[] = [
         questions: {
           id: "questions-am-logarithm",
           title: "Questions",
-          fileUrl: "/resources/sample-notes/%5BTC%5D%20KOM%20AM%20logarithm.pdf",
+          fileUrl: "/resources/sample-notes/%5BSC%5D%20KOM%20AM%20logarithm.pdf",
         },
         answers: {
           id: "answers-am-logarithm",
           title: "Answers",
-          fileUrl: "/resources/sample-notes/%5BSC%5D%20KOM%20AM%20logarithm.pdf",
+          fileUrl: "/resources/sample-notes/%5BTC%5D%20KOM%20AM%20logarithm.pdf",
         },
       },
     ],
