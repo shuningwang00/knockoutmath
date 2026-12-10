@@ -203,12 +203,20 @@ export const sampleNoteCategories: SampleNoteCategory[] = [
     title: "Junior College H2 Math",
     description: "H2 Math samples — vectors, complex numbers, statistics, and pure math topics.",
     programmeHref: "/junior-college-h2-math-tuition/",
-    notes: [
+    notes: [],
+    pairs: [
       {
-        id: "jc-prwc-questions",
-        title: "JC H2 Math PRWC Questions",
-        description: "Sample practice questions for JC H2 Math — see how we structure problem sets to build exam-ready independent thinking.",
-        fileUrl: "/resources/sample-notes/JC%20PRWC%20Questions.pdf",
+        topic: "PRWC Practice Set",
+        questions: {
+          id: "jc-prwc-questions",
+          title: "Questions",
+          fileUrl: "/resources/sample-notes/JC%20PRWC%20Questions.pdf",
+        },
+        answers: {
+          id: "jc-prwc-answers",
+          title: "Answers",
+          fileUrl: "/resources/sample-notes/JC%20PRWC%20Answers.pdf",
+        },
       },
     ],
   },
